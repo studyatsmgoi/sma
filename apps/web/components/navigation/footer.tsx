@@ -54,8 +54,8 @@ function Footer() {
               <div className="flex items-start gap-3">
                 <Phone className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
                 <div className="flex flex-wrap gap-x-3 gap-y-1">
-                  <a href="tel:+919198634977" className="hover:text-foreground transition-colors">+91 91986 34977</a>
                   <a href="tel:+918960788977" className="hover:text-foreground transition-colors">+91 89607 88977</a>
+                  <a href="tel:+918960928977" className="hover:text-foreground transition-colors">+91 89609 28977</a>
                 </div>
               </div>
               <div className="flex items-start gap-3">
