@@ -126,21 +126,6 @@ const leadershipSections: LeadershipSection[] = [
     ],
   },
   {
-    id: "principal",
-    image: "/management/principal.jpg",
-    name: "Mrs. Jyoti Singh",
-    role: "Principal",
-    about:
-      "Guides the academic life of SMA with a focus on discipline, care, and everyday excellence in the classroom.",
-    opening: "Dear students and parents,",
-    quote:
-      "Every child can shine when they are guided with patience, high expectations, and genuine care.",
-    paragraphs: [
-      "At Sankat Mochan Academy, we work to make learning meaningful, structured, and encouraging. Our classrooms aim to build strong habits, clear understanding, and respect for one another.",
-      "We want every student to feel seen, supported, and inspired to do their best—both in studies and in life.",
-    ],
-  },
-  {
     id: "manager",
     image: "/management/manager.jpg",
     name: "Mr. Rahul Maurya",
@@ -155,6 +140,21 @@ const leadershipSections: LeadershipSection[] = [
       "We work to maintain an environment where students can express themselves, grow in character, and feel supported by a strong partnership between school and home.",
     ],
   },
+  {
+    id: "principal",
+    image: "/management/principal.jpg",
+    name: "Mrs. Jyoti Singh",
+    role: "Principal",
+    about:
+      "Guides the academic life of SMA with a focus on discipline, care, and everyday excellence in the classroom.",
+    opening: "Dear students and parents,",
+    quote:
+      "Every child can shine when they are guided with patience, high expectations, and genuine care.",
+    paragraphs: [
+      "At Sankat Mochan Academy, we work to make learning meaningful, structured, and encouraging. Our classrooms aim to build strong habits, clear understanding, and respect for one another.",
+      "We want every student to feel seen, supported, and inspired to do their best—both in studies and in life.",
+    ],
+  }
 ]
 
 function MainAbout() {
