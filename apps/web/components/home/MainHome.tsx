@@ -66,6 +66,12 @@ const leadershipNotes = [
     image: "/management/president.jpg",
     quote:
       "Education is a journey of steady effortâ€”when students learn with sincerity, success follows with confidence.",
+  }, {
+    name: "Mr. Rahul Maurya",
+    role: "Manager",
+    image: "/management/manager.jpg",
+    quote:
+      "A strong school is built through partnershipâ€”when families and educators work together, children flourish.",
   },
   {
     name: "Mrs. Jyoti Singh",
@@ -74,13 +80,7 @@ const leadershipNotes = [
     quote:
       "When learning is structured and caring, students gain not only knowledge but also the confidence to use it well.",
   },
-  {
-    name: "Mr. Rahul Maurya",
-    role: "Manager",
-    image: "/management/manager.jpg",
-    quote:
-      "A strong school is built through partnershipâ€”when families and educators work together, children flourish.",
-  },
+
 ] as const
 
 const quickLinks = [
@@ -373,14 +373,14 @@ export default function MainHome() {
                 <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
               <a
-                href="tel:+919198634977"
+                href="tel:+918960788977"
                 className={buttonVariants({
                   variant: "outline",
                   size: "lg",
                   className: "rounded-full",
                 })}
               >
-                Call +91 91986 34977
+                Call +91 8960788977
               </a>
             </div>
           </div>

@@ -17,14 +17,14 @@ import {
 const phoneContacts = [
   {
     title: "School office",
-    value: "+91 91986 34977",
-    href: "tel:+919198634977",
+    value: "+91 8960788977",
+    href: "tel:+918960788977",
     note: "For admissions, visits, and general enquiries",
   },
   {
     title: "Alternate line",
-    value: "+91 89607 88977",
-    href: "tel:+918960788977",
+    value: "+91 8960928977",
+    href: "tel:+918960928977",
     note: "If the main line is busy or unavailable",
   },
 ] as const
