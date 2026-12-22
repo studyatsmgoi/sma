@@ -378,7 +378,6 @@ export const infrastructureSnapshot: DisclosureDetail[] = [
   { label: "Internet facility", value: "AVAILABLE" },
   { label: "Girls toilets", value: "7" },
   { label: "Boys toilets", value: "6" },
-  { label: "Inspection / infrastructure video link", value: pendingValue },
 ]
 
 export const infrastructureDetailRows: DisclosureDetail[] = [

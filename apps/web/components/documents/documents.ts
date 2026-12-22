@@ -1,4 +1,4 @@
-import type { DisclosureDetail } from "@/components/compliance/compliance"
+﻿import type { DisclosureDetail } from "@/components/compliance/compliance"
 import {
   additionalComplianceResources,
   certificatePages,
@@ -78,6 +78,7 @@ function certificateDetails(slug: string): DisclosureDetail[] {
 function resourceDocument(
   title: string,
   slug: string,
+  attachments: DocumentAttachment[] = [],
   category = "Public Disclosure"
 ): PublicDocument {
   const resource = [...disclosureDocuments, ...additionalComplianceResources].find(
@@ -89,28 +90,49 @@ function resourceDocument(
     title,
     category,
     description: resource?.description ?? pendingValue,
-    details: [{ label: "Document status", value: pendingValue }],
+    details: [
+      {
+        label: "Document status",
+        value:
+          attachments.length > 0
+            ? "Published copy available on this page."
+            : pendingValue,
+      },
+    ],
     sections: resource
       ? [{ title: "About this document", paragraphs: [resource.description] }]
       : [],
-    attachments: [],
+    attachments,
   }
 }
 
-function certificateDocument(title: string, slug: string): PublicDocument {
+function certificateDocument(
+  title: string,
+  slug: string,
+  attachments: DocumentAttachment[] = []
+): PublicDocument {
   const certificate = certificateBySlug.get(slug)
-  if (!certificate) return resourceDocument(title, slug)
+  if (!certificate) return resourceDocument(title, slug, attachments)
 
   return {
     slug,
     title,
     category: "Certificate Disclosure",
     description: certificate.description,
-    details: certificateDetails(slug),
+    details: [
+      {
+        label: "Document status",
+        value:
+          attachments.length > 0
+            ? "Published copy available on this page."
+            : pendingValue,
+      },
+      ...certificateDetails(slug),
+    ],
     sections: [
       { title: "About this certificate", paragraphs: [certificate.description] },
     ],
-    attachments: [],
+    attachments,
   }
 }
 
@@ -121,7 +143,14 @@ export const documents: PublicDocument[] = [
   ),
   resourceDocument(
     "Society / Trust / Company Registration",
-    documentSlug("Society / Trust / Company Registration")
+    documentSlug("Society / Trust / Company Registration"),
+    [
+      {
+        label: "Trust Deed",
+        href: "/docs/trust_deed.pdf",
+        format: "PDF",
+      },
+    ]
   ),
   resourceDocument(
     "No Objection Certificate (NOC)",
@@ -129,10 +158,29 @@ export const documents: PublicDocument[] = [
   ),
   resourceDocument(
     "Recognition Certificate under RTE Act",
-    documentSlug("Recognition Certificate under RTE Act")
+    documentSlug("Recognition Certificate under RTE Act"),
+    [
+      {
+        label: "Recognition Letter",
+        href: "/docs/recognisation_letter.pdf",
+        format: "PDF",
+      },
+    ]
   ),
-  certificateDocument("Building Safety Certificate", "building-safety"),
-  certificateDocument("Fire Safety Certificate", "fire-safety"),
+  certificateDocument("Building Safety Certificate", "building-safety", [
+    {
+      label: "Building Safety Certificate",
+      href: "/docs/building_certificate.pdf",
+      format: "PDF",
+    },
+  ]),
+  certificateDocument("Fire Safety Certificate", "fire-safety", [
+    {
+      label: "Fire Safety Certificate",
+      href: "/docs/fire_safety.pdf",
+      format: "PDF",
+    },
+  ]),
   resourceDocument(
     "DEO Certificate / School Self-Certification",
     documentSlug("DEO Certificate / School Self-Certification")
@@ -141,19 +189,31 @@ export const documents: PublicDocument[] = [
     "Water, Health and Sanitation Certificate",
     "water-sanitation"
   ),
-  certificateDocument("Land Certificate", "land"),
+  certificateDocument("Land Certificate", "land", [
+    {
+      label: "Land Certificate",
+      href: "/docs/land_certificate.pdf",
+      format: "PDF",
+    },
+  ]),
 ]
 
 export function getDocumentBySlug(slug: string) {
   return documents.find((document) => document.slug === slug)
 }
 
-export function linkDocuments<T extends { title: string; href?: string }>(
-  items: T[]
-): T[] {
+export function linkDocuments<
+  T extends { title: string; href?: string; status?: "available" | "pending" },
+>(items: T[]): T[] {
   return items.map((item) => {
     const slug = documentSlugByTitle[item.title]
-    if (!slug || item.href) return item
-    return { ...item, href: `/documents/${slug}` }
+    if (!slug) return item
+    const doc = getDocumentBySlug(slug)
+    const hasAttachments = (doc?.attachments.length ?? 0) > 0
+    return {
+      ...item,
+      href: item.href ?? `/documents/${slug}`,
+      status: hasAttachments ? "available" : item.status,
+    }
   })
 }
