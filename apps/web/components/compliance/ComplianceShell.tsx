@@ -193,7 +193,7 @@ function DetailGrid({
               <p className="text-xs font-semibold tracking-[0.14em] text-muted-foreground uppercase">
                 {item.label}
               </p>
-              <p className="mt-3 text-sm leading-7 text-foreground sm:text-base">
+              <p className="mt-3 text-sm leading-7 whitespace-pre-line text-foreground sm:text-base">
                 {item.value}
               </p>
             </div>

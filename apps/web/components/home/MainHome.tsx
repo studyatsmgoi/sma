@@ -104,7 +104,7 @@ export default function MainHome() {
 
             <div className="space-y-4">
               <p className="text-sm font-medium text-muted-foreground">
-                Kariya Bajhna, Sultanpur, Uttar Pradesh
+                Kariya Bajhana, Kurebhar, Sultanpur, Uttar Pradesh
               </p>
               <h1 className="max-w-3xl font-heading text-3xl leading-tight font-semibold text-balance sm:text-4xl md:text-5xl">
                 Nurturing young minds with knowledge, values, and confidence.
@@ -373,14 +373,14 @@ export default function MainHome() {
                 <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
               <a
-                href="tel:+918960788977"
+                href="tel:8880711168"
                 className={buttonVariants({
                   variant: "outline",
                   size: "lg",
                   className: "rounded-full",
                 })}
               >
-                Call +91 8960788977
+                Call 8880711168
               </a>
             </div>
           </div>

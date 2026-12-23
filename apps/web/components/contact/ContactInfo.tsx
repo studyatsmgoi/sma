@@ -1,7 +1,6 @@
 "use client"
 
 import { ArrowSquareOut } from "@phosphor-icons/react/dist/icons/ArrowSquareOut"
-import { Clock } from "@phosphor-icons/react/dist/icons/Clock"
 import { EnvelopeSimple } from "@phosphor-icons/react/dist/icons/EnvelopeSimple"
 import { MapPin } from "@phosphor-icons/react/dist/icons/MapPin"
 import { Phone } from "@phosphor-icons/react/dist/icons/Phone"
@@ -16,44 +15,21 @@ import {
 
 const phoneContacts = [
   {
-    title: "School office",
-    value: "+91 8960788977",
-    href: "tel:+918960788977",
-    note: "For admissions, visits, and general enquiries",
+    title: "Mobile Number",
+    value: "8880711168",
+    href: "tel:8880711168",
   },
   {
-    title: "Alternate line",
-    value: "+91 8960928977",
-    href: "tel:+918960928977",
-    note: "If the main line is busy or unavailable",
+    title: "Mobile Number",
+    value: "7007959556",
+    href: "tel:7007959556",
   },
 ] as const
 
 const emailContacts = [
   {
-    title: "Manager",
-    email: "manager@sankatmochanacademy.com",
-    description: "General enquiries, admissions, and school administration",
-  },
-  {
-    title: "Director",
-    email: "director@sankatmochanacademy.com",
-    description: "Leadership, partnerships, and institutional matters",
-  },
-  {
-    title: "Principal",
-    email: "principal@sankatmochanacademy.com",
-    description: "Academic concerns and student-related enquiries",
-  },
-  {
-    title: "President",
-    email: "president@sankatmochanacademy.com",
-    description: "Management and governance-related matters",
-  },
-  {
-    title: "Technical support",
-    email: "tech@sankatmochanacademy.com",
-    description: "Website issues, login trouble, or other technical glitches",
+    title: "School",
+    email: "sankatmochanacademy780@gmail.com",
   },
 ] as const
 
@@ -68,8 +44,7 @@ function ContactInfo() {
           Contact the right person
         </h2>
         <CardDescription className="max-w-prose leading-6">
-          For the quickest response, call the school office or email the team
-          best suited to your question. Every contact below is clickable.
+          Call or email the school directly. Every contact below is clickable.
         </CardDescription>
       </CardHeader>
 
@@ -82,9 +57,9 @@ function ContactInfo() {
             Call the school
           </h3>
           <div className="grid gap-3 sm:grid-cols-2">
-            {phoneContacts.map(({ title, value, href, note }) => (
+            {phoneContacts.map(({ title, value, href }) => (
               <a
-                key={title}
+                key={value}
                 href={href}
                 aria-label={`Call ${title} at ${value}`}
                 className="group flex min-h-20 items-start gap-3 rounded-xl border border-border/70 bg-background px-4 py-3 transition-colors hover:bg-muted/60 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:outline-none"
@@ -99,9 +74,6 @@ function ContactInfo() {
                   <span className="mt-1 block font-medium text-foreground group-hover:text-primary">
                     {value}
                   </span>
-                  <span className="mt-1 block text-sm leading-5 text-muted-foreground">
-                    {note}
-                  </span>
                 </span>
               </a>
             ))}
@@ -113,10 +85,10 @@ function ContactInfo() {
             id="contact-email-heading"
             className="text-sm font-semibold text-foreground"
           >
-            Email the right team
+            Email the school
           </h3>
           <ul className="divide-y divide-border/70 rounded-xl border border-border/70 bg-background px-4">
-            {emailContacts.map(({ title, email, description }) => (
+            {emailContacts.map(({ title, email }) => (
               <li key={email}>
                 <a
                   href={`mailto:${email}`}
@@ -133,9 +105,6 @@ function ContactInfo() {
                     <span className="mt-0.5 block break-all text-sm text-primary underline-offset-4 group-hover:underline">
                       {email}
                     </span>
-                    <span className="mt-1 block text-sm leading-5 text-muted-foreground">
-                      {description}
-                    </span>
                   </span>
                 </a>
               </li>
@@ -144,19 +113,6 @@ function ContactInfo() {
         </section>
 
         <div className="grid gap-4 border-t border-border/70 pt-5">
-          <div className="flex items-start gap-3">
-            <span className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
-              <Clock aria-hidden="true" className="size-4" />
-            </span>
-            <div>
-              <h3 className="font-medium text-foreground">Office hours</h3>
-              <p className="mt-1 text-sm leading-6 text-muted-foreground">
-                Monday to Saturday, 9:00 AM–4:00 PM. For campus visits, please
-                call ahead so we can welcome you properly.
-              </p>
-            </div>
-          </div>
-
           <div className="flex flex-col gap-4 rounded-xl border border-border/70 bg-muted/40 p-4 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex min-w-0 items-start gap-3">
               <span className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
@@ -165,7 +121,7 @@ function ContactInfo() {
               <div className="min-w-0">
                 <h3 className="font-medium text-foreground">Visit our campus</h3>
                 <p className="mt-1 text-sm leading-6 text-muted-foreground">
-                  Kariya Bajhna, Sultanpur, Uttar Pradesh
+                  Kariya Bajhana, Kurebhar, Sultanpur, Uttar Pradesh
                 </p>
               </div>
             </div>

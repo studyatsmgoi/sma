@@ -20,7 +20,7 @@ import { Input } from "@workspace/ui/components/input"
 import { Textarea } from "@workspace/ui/components/textarea"
 
 const accessKey = process.env.NEXT_PUBLIC_WEB_3_KEY?.trim()
-const fallbackEmail = "manager@sankatmochanacademy.com"
+const fallbackEmail = "sankatmochanacademy780@gmail.com"
 
 type SubmissionStatus = {
   kind: "error" | "info" | "success"

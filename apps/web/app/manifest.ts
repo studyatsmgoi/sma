@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Sankat Mochan Academy",
     short_name: "SMA",
     description:
-      "Sankat Mochan Academy in Kariya Bajhna, Sultanpur, Uttar Pradesh.",
+      "Sankat Mochan Academy in Kariya Bajhana, Kurebhar, Sultanpur, Uttar Pradesh.",
     start_url: "/",
     display: "standalone",
     background_color: "#faf8f4",

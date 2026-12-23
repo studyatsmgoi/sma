@@ -1,9 +1,20 @@
 import {
   ComplianceShell,
   DetailGrid,
+  PolicySections,
   ResourceGrid,
 } from "@/components/compliance/ComplianceShell"
-import { linkDocuments } from "@/components/documents/documents"
+import { DocumentTables } from "@/components/documents/DocumentTables"
+import {
+  academicCalendarSections,
+  feeStructureTable,
+  infrastructureTables,
+  linkDocuments,
+  pocsoDetails,
+  ptaDetails,
+  schoolManagingCommitteeTable,
+  staffTable,
+} from "@/components/documents/documents"
 import { createPageMetadata } from "@/lib/seo"
 import {
   academicResources,
@@ -75,6 +86,37 @@ function MandatoryPublicDisclosurePage() {
         title="E. School Infrastructure"
         description="Key infrastructure details from the school's public disclosure."
         items={infrastructureSnapshot}
+      />
+
+      <DocumentTables
+        tables={[
+          feeStructureTable,
+          ...infrastructureTables,
+          schoolManagingCommitteeTable,
+          staffTable,
+        ]}
+      />
+
+      <DetailGrid
+        title="PTA Executive Committee"
+        description="Parents Teachers Association office bearers and representatives."
+        items={ptaDetails}
+      />
+
+      <DetailGrid
+        title="POCSO / Internal Complaints Committee"
+        description="Committee members and school safety measures."
+        items={pocsoDetails}
+      />
+
+      <DetailGrid
+        title="Annual Academic Calendar"
+        items={[{ label: "Academic Session", value: "2026–27" }]}
+      />
+
+      <PolicySections
+        title="Annual Academic Calendar Events"
+        sections={academicCalendarSections}
       />
 
       <ResourceGrid

@@ -7,6 +7,8 @@ import {
   PolicySections,
 } from "@/components/compliance/ComplianceShell"
 import { DocumentAttachments } from "@/components/documents/DocumentAttachments"
+import { DocumentPdfPreview } from "@/components/documents/DocumentPdfPreview"
+import { DocumentTables } from "@/components/documents/DocumentTables"
 import {
   documents,
   getDocumentBySlug,
@@ -82,11 +84,23 @@ export default async function DocumentPage({ params }: Props) {
         />
       ) : null}
 
+      {document.tables && document.tables.length > 0 ? (
+        <DocumentTables tables={document.tables} />
+      ) : null}
+
       <DocumentAttachments
         title="Document attachment"
         description="Open or download the published copy of this document."
         attachments={document.attachments}
       />
+
+      {primaryAttachment?.href.startsWith("/docs/") &&
+      primaryAttachment.href.endsWith(".pdf") ? (
+        <DocumentPdfPreview
+          src={primaryAttachment.href}
+          title={document.title}
+        />
+      ) : null}
     </ComplianceShell>
   )
 }

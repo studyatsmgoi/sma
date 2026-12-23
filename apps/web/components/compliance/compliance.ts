@@ -24,7 +24,7 @@ export type CertificateRecord = {
   schoolDetails: DisclosureDetail[]
 }
 
-const pendingValue = "To be updated by school administration"
+const pendingValue = ""
 
 export const schoolIdentity: DisclosureDetail[] = [
   { label: "Name of the school", value: "Sankat Mochan Academy" },
@@ -33,16 +33,16 @@ export const schoolIdentity: DisclosureDetail[] = [
   { label: "UDISE No.", value: "09494108957" },
   {
     label: "Complete address",
-    value: "Kariya Bajhna, Sultanpur, Uttar Pradesh, India",
+    value: "Kariya Bajhana,\nKurebhar,\nSultanpur,\nUttar Pradesh",
   },
   { label: "Principal name", value: "Mrs. Jyoti Singh" },
-  { label: "Principal qualification", value: "M.Sc. B.Ed" },
-  { label: "School email ID", value: "contact@sankatmochanacademy.com" },
+  { label: "Principal qualification", value: "M.Sc. , B.Ed" },
+  { label: "School email ID", value: "sankatmochanacademy780@gmail.com" },
   {
-    label: "Contact details",
-    value: "+91 9198634977, +91 8960788977",
+    label: "Mobile Numbers",
+    value: "8880711168\n7007959556",
   },
-  { label: "Classes currently running", value: "LKG to Class VIII" },
+  { label: "Classes currently running", value: "PG to Class VIII" },
   { label: "School working hours", value: "6 hours" },
 ]
 
@@ -115,26 +115,22 @@ export const certificatePages: CertificateRecord[] = [
     title: "Land Certificate",
     shortTitle: "Land",
     description:
-      "Land ownership and site details should be published in the prescribed format and kept current for affiliation and stakeholder verification.",
+      "The school land at Kariya Bajhana, Kurebhar, Sultanpur is certified under Appendix X by the Tehsildar, Jaisinghpur as a single contiguous plot of 8304 square metres leased to Sankat Mochan Academy.",
     issuingAuthority:
-      "DM / ADM / SDM / Tehsildar / Naib Tehsildar / Registrar / Sub-Registrar or equivalent competent land authority.",
+      "Tehsildar, Jaisinghpur, District Sultanpur, Uttar Pradesh (Appendix X – Land Certificate).",
     cbseRequirement:
       "CBSE's affiliation manual requires the land certificate in the prescribed Appendix X format for affiliation-related filings.",
     validityNote:
-      "The certificate should be issued in the prescribed format and updated as required for the relevant affiliation process.",
+      "Lease validity: 10 December 2024 to 10 November 2054 (29 Years 11 Months).",
     schoolDetails: [
-      { label: "Certificate number", value: pendingValue },
-      { label: "Date of issue", value: pendingValue },
-      { label: "Land area", value: pendingValue },
-      { label: "Plot / survey details", value: pendingValue },
+      { label: "Certificate number", value: "219" },
+      { label: "Total land area", value: "8304 Square Metres" },
+      { label: "Plot / Khasra numbers", value: "1509, 1510, 1515, 1520, 1515G, 1514" },
       {
         label: "Village / district",
-        value: "Kariya Bajhna, Sultanpur, Uttar Pradesh",
+        value: "Kariya Bajhana, Kurebhar / Jaisinghpur, Sultanpur, Uttar Pradesh",
       },
-      {
-        label: "Document upload",
-        value: "Pending upload of self-attested copy",
-      },
+      { label: "Document upload", value: "land_certificate.pdf" },
     ],
   },
   {
@@ -143,26 +139,23 @@ export const certificatePages: CertificateRecord[] = [
     title: "Fire Safety Certificate",
     shortTitle: "Fire Safety",
     description:
-      "The valid fire safety certificate should be issued in the school's name by the competent fire authority and remain available for public disclosure.",
+      "Sankat Mochan Academy has been granted a Fire Safety Certificate (Fire NOC) by the Chief Fire Officer, Sultanpur, Uttar Pradesh Fire & Emergency Services, valid up to 22 May 2031.",
     issuingAuthority:
-      "Government Fire Safety Department or authorized officer of the competent local body, such as a Municipal Corporation.",
+      "Uttar Pradesh Fire & Emergency Services — Chief Fire Officer (CFO), Sultanpur.",
     cbseRequirement:
       "CBSE requires a valid fire safety certificate in the school's name. Equipment inspection letters alone are not treated as the certificate.",
     validityNote:
-      "The certificate should remain valid as on the relevant date of submission and public display.",
+      "5 Years (23 May 2026 – 22 May 2031), subject to continued compliance with prescribed safety conditions.",
     schoolDetails: [
-      { label: "Certificate number", value: pendingValue },
-      { label: "Date of issue", value: pendingValue },
-      { label: "Valid up to", value: pendingValue },
       {
-        label: "Issued in favour of",
-        value: "Sankat Mochan Group Of Institutions",
+        label: "Certificate number",
+        value: "UPFS/2026/199349/SLP/SULTANPUR/1331/CFO",
       },
-      { label: "Issuing authority office", value: pendingValue },
-      {
-        label: "Document upload",
-        value: "Pending upload of self-attested copy",
-      },
+      { label: "Date of issue", value: "23 May 2026" },
+      { label: "Valid up to", value: "22 May 2031" },
+      { label: "Occupancy category", value: "Educational Institution" },
+      { label: "Issuing authority office", value: "Chief Fire Officer, Sultanpur" },
+      { label: "Document upload", value: "fire_safety.pdf" },
     ],
   },
   {
@@ -171,23 +164,19 @@ export const certificatePages: CertificateRecord[] = [
     title: "Water, Health and Sanitation Certificate",
     shortTitle: "Water & Sanitation",
     description:
-      "Safe drinking water and sanitary conditions should be certified by the competent authority and displayed alongside the school's public disclosures.",
+      "Sankat Mochan Academy has been certified by U.P. Jal Nigam (Rural), Sultanpur for safe drinking water facilities and hygienic sanitation arrangements.",
     issuingAuthority:
-      "Officer not below the rank prescribed by CBSE, usually from Government Public Health Engineering Department or authorized local body authority.",
+      "Assistant Engineer, U.P. Jal Nigam (Rural), Sultanpur — Division Office, U.P. Jal Nigam (Rural), Sultanpur.",
     cbseRequirement:
       "CBSE requires a valid safe drinking water and sanitary condition certificate in the prescribed format, accompanied where applicable by supporting public health reports.",
-    validityNote:
-      "The school should maintain valid sanitation and potable water certification and update the public record when renewed.",
+    validityNote: "Validity: 1 Year from the date of certificate (10 November 2026).",
     schoolDetails: [
-      { label: "Certificate number", value: pendingValue },
-      { label: "Date of issue", value: pendingValue },
-      { label: "Valid up to", value: pendingValue },
-      { label: "Water source / remarks", value: pendingValue },
-      { label: "Issuing authority office", value: pendingValue },
-      {
-        label: "Document upload",
-        value: "Pending upload of self-attested copy",
-      },
+      { label: "Certificate number", value: "UPJN/AYO/Feb/24/06" },
+      { label: "Date of issue", value: "10 November 2026" },
+      { label: "Inspection date", value: "08 November 2026" },
+      { label: "Water source / remarks", value: "Tube Well (Submersible); test report UPJN/SL/NOV/08/06" },
+      { label: "Issuing authority office", value: "U.P. Jal Nigam (Rural), Sultanpur" },
+      { label: "Document upload", value: "water.pdf" },
     ],
   },
   {
@@ -196,23 +185,19 @@ export const certificatePages: CertificateRecord[] = [
     title: "Building Safety Certificate",
     shortTitle: "Building Safety",
     description:
-      "The building safety certificate should cover all school blocks and floors and be issued by the competent government engineering authority.",
+      "The school building of Sankat Mochan Academy has been inspected and certified structurally safe by the Public Works Department (PWD), Sultanpur, for 1 block with G + 3 floors and 16 classrooms.",
     issuingAuthority:
-      "Officer not below the rank of Assistant Engineer from the competent Government Works Department.",
+      "Public Works Department (PWD), Sultanpur, Uttar Pradesh — Executive Engineer, PWD Sultanpur (Authorized Building Safety Certifying Authority).",
     cbseRequirement:
       "CBSE requires the building safety certificate in the prescribed format and expects it to mention all school blocks and the number of floors in each block.",
-    validityNote:
-      "The school should keep the certificate current and update the disclosure page whenever a new certificate is issued.",
+    validityNote: "Validity: 5 Years from the certificate issue date (08 May 2026).",
     schoolDetails: [
-      { label: "Certificate number", value: pendingValue },
-      { label: "Date of issue", value: pendingValue },
-      { label: "Valid up to", value: pendingValue },
-      { label: "Covered blocks / floors", value: pendingValue },
-      { label: "Issuing authority office", value: pendingValue },
-      {
-        label: "Document upload",
-        value: "Pending upload of self-attested copy",
-      },
+      { label: "Certificate number", value: "29" },
+      { label: "Date of issue", value: "08 May 2026" },
+      { label: "Inspection date", value: "04 May 2026" },
+      { label: "Covered blocks / floors", value: "1 Block, G + 3 Floors, 16 Classrooms" },
+      { label: "Built-up area", value: "3466 Sq. Metres" },
+      { label: "Document upload", value: "building_certificate.pdf" },
     ],
   },
 ]
@@ -280,42 +265,42 @@ export const additionalComplianceResources: DisclosureResource[] = [
   {
     title: "Infrastructure Details",
     description:
-      "Public infrastructure details for campus facilities, classrooms, labs, and amenities.",
+      "School building, classrooms, laboratories, toilet facilities, tubewell and CWSN toilets.",
     status: "pending",
     meta: "Supporting public disclosure document",
   },
   {
     title: "Staff Statement",
     description:
-      "Staff statement with role-wise details for public disclosure.",
+      "Staff details published alongside the official Staff Statement PDF.",
     status: "pending",
     meta: "Supporting public disclosure document",
   },
   {
-    title: "School Management Committee",
+    title: "School Managing Committee",
     description:
-      "Public-facing SMC details and supporting document for disclosure.",
+      "School Managing Committee members and designations.",
     status: "pending",
     meta: "Supporting public disclosure document",
   },
   {
     title: "Parents Teachers Association",
     description:
-      "PTA details and supporting document for public disclosure.",
+      "PTA Executive Committee office bearers and representatives.",
     status: "pending",
     meta: "Supporting public disclosure document",
   },
   {
     title: "POCSO Committee",
     description:
-      "POCSO committee details and supporting document for public disclosure.",
+      "POCSO / Internal Complaints Committee members and school safety measures.",
     status: "pending",
     meta: "Supporting public disclosure document",
   },
   {
     title: "Transfer Certificate Format",
     description:
-      "Format of the school transfer certificate for public reference.",
+      "Official Transfer Certificate format uploaded by the school.",
     status: "pending",
     meta: "Supporting public disclosure document",
   },
@@ -332,19 +317,19 @@ export const academicResources: DisclosureResource[] = [
   {
     title: "Fee Structure",
     description:
-      "Current fee structure published for parents and visitors.",
+      "Fee Structure (Session 2025-26) with class-wise admission and tuition fees.",
     status: "pending",
   },
   {
     title: "Annual Academic Calendar",
     description:
-      "Academic calendar for the current session.",
+      "Academic Session 2026–27 with major events, national celebrations, and religious & cultural celebrations.",
     status: "pending",
   },
   {
     title: "Holiday List",
     description:
-      "Holiday list for the current session.",
+      "Government holiday list applicable for the academic session 2026.",
     status: "pending",
   },
 ]
@@ -354,20 +339,28 @@ export const staffSnapshot: DisclosureDetail[] = [
   { label: "Total number of teachers", value: "21" },
   { label: "TGT", value: "07" },
   { label: "NTT", value: "03" },
-  { label: "Counsellor", value: "01" },
+  { label: "Counseller", value: "01" },
   { label: "Librarian", value: "01" },
-  { label: "Special educator", value: "01" },
+  { label: "Special Educator", value: "01" },
   { label: "TRT", value: "06" },
   { label: "PTI", value: "01" },
 ]
 
 export const infrastructureSnapshot: DisclosureDetail[] = [
-  { label: "Total campus area (sq. mtr)", value: "6800" },
-  { label: "Classrooms: count and size", value: "40 & 25X20" },
+  { label: "Running Classrooms", value: "11\n25 × 20 ft" },
+  { label: "Vacant Classrooms", value: "7\n25 × 20 ft" },
+  { label: "Composite Science Lab", value: "1\n30 × 20 ft" },
+  { label: "Physics Laboratory", value: "1\n30 × 20 ft" },
+  { label: "Chemistry Laboratory", value: "1\n30 × 20 ft" },
+  { label: "Biology Laboratory", value: "1\n30 × 20 ft" },
+  { label: "Computer Laboratory", value: "1\n30 × 20 ft" },
+  { label: "Mathematics Laboratory", value: "1\n30 × 20 ft" },
   { label: "Total labs", value: "06" },
-  { label: "Internet facility", value: "AVAILABLE" },
-  { label: "Girls toilets", value: "7" },
+  { label: "Library", value: "1\n41 × 30 ft" },
   { label: "Boys toilets", value: "6" },
+  { label: "Girls toilets", value: "5" },
+  { label: "Staff toilets", value: "2" },
+  { label: "CWSN toilets", value: "Boys: 5\nGirls: 4" },
 ]
 
 export { legalPages } from "./legalPolicies"

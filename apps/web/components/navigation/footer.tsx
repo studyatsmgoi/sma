@@ -48,19 +48,19 @@ function Footer() {
             <div className="space-y-3 text-sm text-muted-foreground">
               <div className="flex items-start gap-3">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-                <span>Kariya Bajhna, Sultanpur, Uttar Pradesh</span>
+                <span>Kariya Bajhana, Kurebhar, Sultanpur, Uttar Pradesh</span>
               </div>
               <div className="flex items-start gap-3">
                 <Phone className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
                 <div className="flex flex-wrap gap-x-3 gap-y-1">
-                  <a href="tel:+918960788977" className="hover:text-foreground transition-colors">+91 89607 88977</a>
-                  <a href="tel:+918960928977" className="hover:text-foreground transition-colors">+91 89609 28977</a>
+                  <a href="tel:8880711168" className="hover:text-foreground transition-colors">8880711168</a>
+                  <a href="tel:7007959556" className="hover:text-foreground transition-colors">7007959556</a>
                 </div>
               </div>
               <div className="flex items-start gap-3">
                 <EnvelopeSimple className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-                <a href="mailto:manager@sankatmochanacademy.com" className="break-all hover:text-foreground transition-colors">
-                  manager@sankatmochanacademy.com
+                <a href="mailto:sankatmochanacademy780@gmail.com" className="break-all hover:text-foreground transition-colors">
+                  sankatmochanacademy780@gmail.com
                 </a>
               </div>
             </div>
@@ -110,7 +110,7 @@ function Footer() {
             &copy; {new Date().getFullYear()} Sankat Mochan Academy. All rights reserved.
           </p>
           <p className="text-sm text-muted-foreground">
-            Kariya Bajhna, Sultanpur, Uttar Pradesh
+            Kariya Bajhana, Kurebhar, Sultanpur, Uttar Pradesh
           </p>
         </div>
       </div>
