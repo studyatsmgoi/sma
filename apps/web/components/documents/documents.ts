@@ -666,6 +666,16 @@ export const documents: PublicDocument[] = [
         href: "/docs/self_certification.pdf",
         format: "PDF",
       },
+      {
+        label: "Principal Resignation Letter (Archana Srivastava)",
+        href: "/docs/resignation-principal.pdf",
+        format: "PDF",
+      },
+      {
+        label: "Principal Appointment Letter (Jyoti Singh)",
+        href: "/docs/principal-appointment-letter.pdf",
+        format: "PDF",
+      },
     ],
     "Public Disclosure",
     [
@@ -673,13 +683,22 @@ export const documents: PublicDocument[] = [
         title: "Self-Certification Proforma",
         paragraphs: [
           "Application Category: Fresh Affiliation up to Senior Secondary Level.",
-          "School Authorities: Principal — Archana Srivastava; Manager / Signing Authority — Rahul Kumar.",
+          "School Authorities (as per self-certification): Principal — Archana Srivastava; Manager / Signing Authority — Rahul Kumar.",
+        ],
+      },
+      {
+        title: "Principal Update",
+        paragraphs: [
+          "Archana Srivastava resigned from the post of Principal on 15 March 2026. The resignation letter is attached.",
+          "Jyoti Singh joined as Principal. The appointment letter is attached.",
         ],
       },
     ],
     [
       { label: "Application Category", value: "Fresh Affiliation up to Senior Secondary Level" },
-      { label: "Principal", value: "Archana Srivastava" },
+      { label: "Current Principal", value: "Jyoti Singh" },
+      { label: "Former Principal (as per self-certification)", value: "Archana Srivastava" },
+      { label: "Resignation Date (Former Principal)", value: "15 March 2026" },
       { label: "Manager / Signing Authority", value: "Rahul Kumar" },
       { label: "Trust Registration Number", value: "202400916002891" },
       { label: "Registration Authority", value: "Sub Registrar, Jaisinghpur, Sultanpur" },
