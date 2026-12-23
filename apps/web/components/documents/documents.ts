@@ -48,6 +48,7 @@ const documentSlugByTitle: Record<string, string> = {
   "CBSE Circular 04/2025 (NOC Clarification)": "cbse-noc-circular",
   "Fee Structure": "fee-structure",
   "Annual Academic Calendar": "annual-academic-calendar",
+  "Holiday List": "holiday-list",
 }
 
 function documentSlug(title: string): string {
@@ -324,6 +325,18 @@ export const documents: PublicDocument[] = [
       {
         label: "Annual Academic Calendar",
         href: "/docs/academic_calender.pdf",
+        format: "PDF",
+      },
+    ],
+    "Academics"
+  ),
+  resourceDocument(
+    "Holiday List",
+    documentSlug("Holiday List"),
+    [
+      {
+        label: "Holiday List",
+        href: "/docs/holiday-list.pdf",
         format: "PDF",
       },
     ],

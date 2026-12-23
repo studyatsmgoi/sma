@@ -341,6 +341,12 @@ export const academicResources: DisclosureResource[] = [
       "Academic calendar for the current session.",
     status: "pending",
   },
+  {
+    title: "Holiday List",
+    description:
+      "Holiday list for the current session.",
+    status: "pending",
+  },
 ]
 
 export const staffSnapshot: DisclosureDetail[] = [
