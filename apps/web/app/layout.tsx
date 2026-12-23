@@ -21,7 +21,6 @@ const geistMono = Geist_Mono({
 const navLinks = [
   { title: "Home", path: "/" },
   { title: "About", path: "/about" },
-  { title: "Departments", path: "/departments" },
   { title: "Gallery", path: "/gallery" },
   { title: "Legal", path: "/legal" },
   { title: "Contact", path: "/contact" },

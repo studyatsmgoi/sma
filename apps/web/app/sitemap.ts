@@ -1,7 +1,6 @@
-﻿import type { MetadataRoute } from "next"
+import type { MetadataRoute } from "next"
 
 import { legalPages } from "@/components/compliance/compliance"
-import { departments } from "@/components/departments/departments"
 import { documents } from "@/components/documents/documents"
 import { siteConfig } from "@/lib/seo"
 
@@ -9,7 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     "",
     "/about",
-    "/departments",
     "/gallery",
     "/contact",
     "/legal",
@@ -18,7 +16,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const allRoutes = [
     ...routes,
-    ...departments.map((department) => `/departments/${department.slug}`),
     ...documents.map((document) => `/documents/${document.slug}`),
     ...legalPages
       .map((policy) => policy.href)

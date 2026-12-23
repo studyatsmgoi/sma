@@ -5,7 +5,6 @@ import { EnvelopeSimple, MapPin, Phone } from "@phosphor-icons/react/dist/ssr"
 const siteLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/departments", label: "Departments" },
   { href: "/gallery", label: "Gallery" },
   { href: "/contact", label: "Contact" },
 ] as const

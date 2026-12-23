@@ -13,7 +13,6 @@ import {
   infrastructureSnapshot,
   schoolIdentity,
   staffSnapshot,
-  websiteInformationResources,
 } from "@/components/compliance/compliance"
 
 export const metadata = createPageMetadata({
@@ -27,8 +26,8 @@ function MandatoryPublicDisclosurePage() {
   return (
     <ComplianceShell
       eyebrow="Mandatory Public Disclosure"
-      title="Public disclosure structure aligned to current CBSE website requirements."
-      description="This section is structured around CBSE&apos;s Mandatory Public Disclosure categories, with direct routes for key safety certificates and supporting school information."
+      title="Public disclosure information for Sankat Mochan Academy."
+      description="This section brings together the school's public information, certificates, and key documents in one place for parents and visitors."
       actions={[
         {
           href: "/contact",
@@ -44,43 +43,37 @@ function MandatoryPublicDisclosurePage() {
     >
       <DetailGrid
         title="A. General Information"
-        description="Core school identity fields expected under the Mandatory Public Disclosure format."
+        description="Core school identity and contact details."
         items={schoolIdentity}
       />
 
       <ResourceGrid
         title="B. Documents and Information"
-        description="These are the core public disclosure document slots referenced by CBSE under Appendix IX."
+        description="Key public disclosure documents and certificates."
         items={linkDocuments(disclosureDocuments)}
       />
 
       <ResourceGrid
-        title="Additional Essential Compliance Resources"
-        description="These routes help cover the requested certificate pages and operational public-compliance access points."
+        title="Additional Public Documents"
+        description="Supporting school documents and committee information."
         items={linkDocuments(additionalComplianceResources)}
       />
 
       <ResourceGrid
-        title="Website Information Expected Beyond The Core MPD Grid"
-        description="These pages support the broader CBSE website expectations around affiliation status, infrastructure, teacher details, student strength, annual reporting, and public information access."
-        items={websiteInformationResources}
-      />
-
-      <ResourceGrid
         title="C. Result and Academics"
-        description="Academic, fee, SMC, PTA, and result pages prepared for verified annual updates."
-        items={academicResources}
+        description="Academic documents published for parents and visitors."
+        items={linkDocuments(academicResources)}
       />
 
       <DetailGrid
         title="D. Staff (Teaching)"
-        description="Appendix IX expects staff snapshots including principal, teacher counts, section ratio, and support staff roles."
+        description="Staff details as shared for public disclosure."
         items={staffSnapshot}
       />
 
       <DetailGrid
         title="E. School Infrastructure"
-        description="Update these values with verified current infrastructure details and inspection media links."
+        description="Key infrastructure details from the school's public disclosure."
         items={infrastructureSnapshot}
       />
 
@@ -89,8 +82,6 @@ function MandatoryPublicDisclosurePage() {
         description="Primary source material used to structure this disclosure area."
         items={cbseReferenceLinks}
       />
-
-     
     </ComplianceShell>
   )
 }
